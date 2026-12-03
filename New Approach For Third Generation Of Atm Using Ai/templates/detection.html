@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ATM AI Face Authentication</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+
+background:linear-gradient(
+rgba(5,10,35,0.92),
+rgba(5,10,35,0.92)
+),
+url('{{ url_for("static", filename="inp4.gif") }}');
+
+background-size:cover;
+background-position:center;
+
+color:white;
+
+}
+
+/* NAVBAR */
+
+.navbar{
+
+width:100%;
+height:70px;
+
+display:flex;
+align-items:center;
+
+padding-left:25px;
+
+background:rgba(0,0,0,0.45);
+backdrop-filter:blur(10px);
+
+}
+
+.navbar button{
+
+margin-right:15px;
+
+padding:10px 22px;
+
+border:none;
+
+border-radius:25px;
+
+font-size:15px;
+
+font-weight:600;
+
+cursor:pointer;
+
+color:white;
+
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+
+transition:0.3s;
+
+box-shadow:0 4px 12px rgba(0,0,0,0.6);
+
+}
+
+.navbar button:hover{
+
+transform:scale(1.08);
+
+background:linear-gradient(45deg,#ff512f,#dd2476);
+
+}
+
+
+/* MAIN */
+
+.container{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+justify-content:center;
+
+height:85vh;
+
+}
+
+/* CAMERA CARD */
+
+.camera-card{
+
+background:rgba(255,255,255,0.08);
+
+backdrop-filter:blur(10px);
+
+padding:30px;
+
+border-radius:12px;
+
+box-shadow:0 0 25px rgba(0,0,0,0.7);
+
+text-align:center;
+
+}
+
+h1{
+
+font-size:32px;
+
+margin-bottom:20px;
+
+color:#ffd700;
+
+}
+
+/* VIDEO FRAME */
+
+.video-box{
+
+width:640px;
+height:480px;
+
+border:4px solid white;
+border-radius:10px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+margin-bottom:20px;
+
+background:black;
+
+}
+
+.video-box img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+/* BUTTONS */
+
+.buttons-container{
+
+display:flex;
+
+gap:20px;
+
+justify-content:center;
+
+}
+
+.buttons-container button{
+
+padding:12px 28px;
+
+border:none;
+
+border-radius:25px;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+color:white;
+
+transition:0.3s;
+
+}
+
+/* START BUTTON */
+
+.start-btn{
+
+background:linear-gradient(45deg,#32cd32,#228b22);
+
+}
+
+.start-btn:hover{
+
+transform:scale(1.08);
+
+}
+
+/* STOP BUTTON */
+
+.stop-btn{
+
+background:linear-gradient(45deg,#ff512f,#dd2476);
+
+}
+
+.stop-btn:hover{
+
+transform:scale(1.08);
+
+}
+
+/* RETURN BUTTON */
+
+.return-btn{
+
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+
+}
+
+.return-btn:hover{
+
+transform:scale(1.08);
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<button onclick="location.href='/'">
+🏠 Home
+</button>
+
+<button onclick="location.href='/Facial_Biometric'">
+👤 ATM Registration
+</button>
+
+</div>
+
+
+
+<div class="container">
+
+<div class="camera-card">
+
+<h1>🏧 ATM AI Face Authentication</h1>
+
+
+<!-- VIDEO FRAME -->
+
+<div class="video-box">
+
+<img id="videoStream" src="">
+
+</div>
+
+
+<!-- BUTTONS -->
+
+<div class="buttons-container">
+
+<button class="start-btn" onclick="startStream()">
+▶ Start Detection
+</button>
+
+<form action="{{ url_for('stop_detection') }}" method="get">
+
+<button type="submit" class="stop-btn">
+🛑 Stop Detection
+</button>
+
+</form>
+
+<button class="return-btn" onclick="location.href='/process'">
+🔙 Return
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+function startStream(){
+
+document.getElementById("videoStream").src="{{ url_for('video_feed') }}";
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Based Third Generation ATM System</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+
+background:linear-gradient(
+rgba(5,10,35,0.92),
+rgba(5,10,35,0.92)
+),
+url('{{ url_for("static", filename="inp1.gif") }}');
+
+background-size:cover;
+background-position:center;
+
+color:white;
+
+}
+
+/* NAVBAR */
+
+.navbar{
+
+width:100%;
+height:70px;
+
+display:flex;
+align-items:center;
+
+padding-left:25px;
+
+background:rgba(0,0,0,0.45);
+backdrop-filter:blur(8px);
+
+}
+
+/* NAV BUTTONS */
+
+.navbar button{
+
+margin-right:15px;
+
+padding:10px 22px;
+
+border:none;
+
+border-radius:25px;
+
+font-size:15px;
+
+font-weight:600;
+
+cursor:pointer;
+
+color:white;
+
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+
+transition:0.3s;
+
+box-shadow:0 4px 12px rgba(0,0,0,0.6);
+
+}
+
+.navbar button:hover{
+
+transform:scale(1.08);
+
+background:linear-gradient(45deg,#ff512f,#dd2476);
+
+}
+
+
+/* MAIN CONTAINER */
+
+.container{
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+height:85vh;
+
+}
+
+/* CENTER CARD */
+
+.card{
+
+background:rgba(255,255,255,0.08);
+
+backdrop-filter:blur(10px);
+
+padding:50px;
+
+border-radius:12px;
+
+text-align:center;
+
+box-shadow:0 0 25px rgba(0,0,0,0.7);
+
+width:500px;
+
+}
+
+/* TITLE */
+
+h1{
+
+font-size:34px;
+
+margin-bottom:30px;
+
+color:#ffd700;
+
+}
+
+/* BUTTON CONTAINER */
+
+.btn-container{
+
+display:flex;
+
+gap:20px;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+/* BUTTON STYLE */
+
+.btn{
+
+padding:14px 30px;
+
+font-size:17px;
+
+font-weight:600;
+
+border:none;
+
+border-radius:30px;
+
+cursor:pointer;
+
+color:white;
+
+transition:0.3s;
+
+}
+
+/* ABOUT BUTTON */
+
+.btn-about{
+
+background:linear-gradient(45deg,#32cd32,#228b22);
+
+}
+
+.btn-about:hover{
+
+transform:scale(1.08);
+
+}
+
+/* START ATM BUTTON */
+
+.btn-start{
+
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+
+}
+
+.btn-start:hover{
+
+transform:scale(1.08);
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<!-- TOP LEFT NAVIGATION -->
+
+<div class="navbar">
+
+<button onclick="location.href='/'">
+🏠 Home
+</button>
+
+
+
+</div>
+
+
+
+<div class="container">
+
+<div class="card">
+
+<h1>🏧 AI Based Third Generation ATM System</h1>
+
+
+<div class="btn-container">
+
+<button class="btn btn-about" onclick="location.href='/about'">
+📖 About ATM AI System
+</button>
+
+
+<button class="btn btn-start" onclick="location.href='/process'">
+🤖 Start ATM Authentication
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

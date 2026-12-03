@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Third Generation ATM Using AI</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+
+/* AI style background */
+
+background:linear-gradient(
+rgba(5,10,30,0.95),
+rgba(5,10,30,0.95)
+),
+url('{{ url_for("static", filename="atm_bg.jpg") }}');
+
+background-size:cover;
+background-position:center;
+
+color:white;
+
+}
+
+/* NAVBAR */
+
+.navbar{
+
+width:100%;
+height:70px;
+
+display:flex;
+align-items:center;
+
+padding-left:30px;
+
+background:rgba(0,0,0,0.35);
+backdrop-filter:blur(8px);
+
+}
+
+/* NAV BUTTONS */
+
+.navbar button{
+
+margin-right:15px;
+
+padding:10px 22px;
+
+font-size:15px;
+
+border:none;
+
+border-radius:30px;
+
+cursor:pointer;
+
+font-weight:600;
+
+color:white;
+
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+
+transition:0.3s;
+
+box-shadow:0 4px 10px rgba(0,0,0,0.6);
+
+}
+
+.navbar button:hover{
+
+transform:scale(1.08);
+
+background:linear-gradient(45deg,#ff512f,#dd2476);
+
+}
+
+/* MAIN CONTENT CARD */
+
+.container{
+
+width:75%;
+
+margin:auto;
+
+margin-top:40px;
+
+padding:40px;
+
+background:rgba(255,255,255,0.08);
+
+border-radius:12px;
+
+backdrop-filter:blur(10px);
+
+box-shadow:0 0 25px rgba(0,0,0,0.7);
+
+}
+
+/* HEADINGS */
+
+h1{
+
+text-align:center;
+
+font-size:2.6rem;
+
+color:#ffd700;
+
+margin-bottom:25px;
+
+text-shadow:2px 2px 6px black;
+
+}
+
+h2{
+
+font-size:1.9rem;
+
+color:#00ffd5;
+
+margin-top:25px;
+
+border-bottom:3px solid #00ffd5;
+
+padding-bottom:5px;
+
+}
+
+/* TEXT */
+
+p,li{
+
+font-size:1.2rem;
+
+line-height:1.7;
+
+color:#f1f1f1;
+
+}
+
+ul,ol{
+
+padding-left:25px;
+
+}
+
+li{
+
+margin-bottom:10px;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP LEFT NAVBAR -->
+
+<div class="navbar">
+
+<button onclick="location.href='/'">
+🏠 Home
+</button>
+
+
+</div>
+
+
+<div class="container">
+
+<h1>🤖 New Approach For Third Generation Of ATM Using AI 🏧</h1>
+
+
+<!-- INTRODUCTION -->
+
+<h2>📌 Introduction</h2>
+
+<p>
+
+The Third Generation ATM using Artificial Intelligence introduces an advanced
+banking system that enhances security, automation, and user convenience.
+Traditional ATM systems rely mainly on debit cards and PIN authentication,
+which are vulnerable to theft, skimming attacks, and password leaks.
+
+</p>
+
+<p>
+
+This new AI-based ATM system integrates facial recognition, machine learning,
+and intelligent monitoring to authenticate users securely. By analyzing
+biometric facial features and behavioral patterns, the system verifies
+customer identity before allowing transactions.
+
+</p>
+
+
+
+<!-- USES -->
+
+<h2>🔍 Uses</h2>
+
+<ul>
+
+<li>🔐 Secure ATM authentication using AI and biometrics</li>
+
+<li>🏦 Fraud prevention in banking transactions</li>
+
+<li>📱 Card-less ATM withdrawal systems</li>
+
+<li>👤 Identity verification for banking customers</li>
+
+<li>🛡️ Real-time monitoring of ATM security</li>
+
+</ul>
+
+
+
+<!-- APPLICATIONS -->
+
+<h2>💡 Applications</h2>
+
+<ul>
+
+<li>🏦 Smart banking systems</li>
+
+<li>🏧 AI-powered ATM machines</li>
+
+<li>💳 Secure financial transaction platforms</li>
+
+<li>🔐 Biometric identity verification systems</li>
+
+<li>📊 Fraud detection and prevention systems</li>
+
+</ul>
+
+
+
+<!-- ADVANTAGES -->
+
+<h2>🚀 Advantages</h2>
+
+<ol>
+
+<li>✔️ Eliminates need for physical ATM cards</li>
+
+<li>✔️ Highly secure AI-based authentication</li>
+
+<li>✔️ Reduces ATM fraud and card cloning</li>
+
+<li>✔️ Faster transaction verification</li>
+
+<li>✔️ Contactless banking experience</li>
+
+<li>✔️ Intelligent monitoring of suspicious activities</li>
+
+<li>✔️ Improved customer convenience</li>
+
+<li>✔️ Advanced biometric identity protection</li>
+
+<li>✔️ Real-time transaction validation</li>
+
+<li>✔️ Future-ready smart banking infrastructure</li>
+
+</ol>
+
+
+
+<!-- THEORY -->
+
+<h2>📖 Theory</h2>
+
+<p>
+
+The proposed Third Generation ATM system uses Artificial Intelligence and
+biometric recognition technologies to authenticate users. The system first
+captures the user's facial image using a camera installed in the ATM machine.
+This image is processed using deep learning models such as Convolutional Neural
+Networks (CNN) for face detection and recognition.
+
+</p>
+
+<p>
+
+Once the face is detected, unique facial features are extracted and converted
+into numerical feature vectors known as facial embeddings. These embeddings are
+compared with stored customer data in the banking database using similarity
+algorithms.
+
+</p>
+
+<p>
+
+If the similarity score exceeds a predefined threshold, the system verifies the
+customer identity and allows banking transactions such as withdrawals, balance
+checks, and fund transfers. If the match fails, the system denies access and
+can alert security systems.
+
+</p>
+
+</div>
+
+</body>
+</html>
